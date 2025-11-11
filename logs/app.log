@@ -1,0 +1,12 @@
+[2025-11-11 19:18:09] INFO: MongoDB connected: mongodb://127.0.0.1:27017/ecommerce
+[2025-11-11 19:18:09] INFO: Server running on port 3000
+[2025-11-11 19:46:51] INFO: Usuário logado: 6913ba79a99d9673fb3aad3d
+[2025-11-11 19:47:22] INFO: Produto criado: 6913bcfad1d3b97fe3827625
+[2025-11-11 19:48:03] INFO: Produto atualizado: 6913bcfad1d3b97fe3827625
+[2025-11-11 19:48:11] INFO: Produto atualizado: 6913bcfad1d3b97fe3827625
+[2025-11-11 19:48:24] INFO: Produto deletado: 6913bcfad1d3b97fe3827625
+[2025-11-11 19:48:47] INFO: Produto criado: 6913bd4fd1d3b97fe382762d
+[2025-11-11 19:49:09] INFO: Usuário criado: 6913bd65d1d3b97fe3827630
+[2025-11-11 19:49:43] INFO: Usuário deletado: 6913bd65d1d3b97fe3827630
+[2025-11-11 19:49:51] INFO: Usuário criado: 6913bd8fd1d3b97fe3827635
+[2025-11-11 19:50:54] INFO: Pedido criado: 6913bdced1d3b97fe382763b
